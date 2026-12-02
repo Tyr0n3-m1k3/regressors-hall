@@ -18,7 +18,7 @@ window.addEventListener('load', () => {
 });
 
 const novels = [
-  // 7 Published Novels
+  // 8 Published Novels
   { 
     id: 1, 
     title: "Disaster-Level Player Is Too Good at Broadcasting", 
@@ -81,6 +81,15 @@ const novels = [
     link: "https://www.webnovel.com", 
     img: "images/Hell Debut.jpeg", 
     desc: "After surviving an apocalypse and finally returning to Earth, I thought I could live a normal life.\n『Contribution to the Completion of the Apocalypse: 0.87%』\n『Your contribution to the world's salvation has been deemed insufficient.』\n『New Objective: Debut as an Idol.』\n『Failure Penalty: Forced Return to the Otherworld.』\n...You've got to be kidding me.\nI have absolutely no intention of going back to that hellhole.\nTo hell with regression. I'm going to debut!" 
+  },
+  { 
+    id: 16, 
+    title: "On the Day I Became an Actor, Gates Appeared", 
+    status: "Published", 
+    platform: "Webnovel", 
+    link: "https://www.webnovel.com", 
+    img: "images/actor gates.jpeg", 
+    desc: "Film school graduate Kim Hanseong finally landed a role at a major agency. On the very day he was supposed to film, gates appeared.\n\nThey tore open passages to other worlds and unleashed monsters. In response, superhumans known as hunters awakened to fight them.\n\nAnd amidst that Hanseong discovers a strange ability: whenever he fully immerses himself in a role, he gains the abilities and skills of that character.\n\n[Breaking] S-Rank Hunter Gang Hyuk to receive his own movie after retiring\n-Posted by u/GateWatcher77\n-[Gang Hyuk. THE Gang Hyuk. Retired for 6 years and now he's getting a biopic?? Casting for the lead role opens next week.]\n\nIf he's going to survive in this cutthroat world, he needs that role. Play the strongest hunter alive, and he takes his power for himself.\n\n\"But what are these conditions to be met?\"" 
   },
   
   // 2 Currently Active Patreon Daily Release Novels
